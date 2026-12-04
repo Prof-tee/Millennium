@@ -5,63 +5,63 @@ import Footer from "../components/Footer";
 
 export default function Page() {
   return (
-    <main>
-     <Navbar />
-      <div className="container m-10 ">
-        <p className ="text-teal-500">GET IN TOUCH</p>
-        <h1 className = "font-bold text-7xl font-serif">Contact Us</h1>
+    <main className="min-h-screen overflow-x-hidden">
+      <Navbar />
+      <div className="mx-auto w-full max-w-6xl px-5 py-8 sm:px-8 md:px-10 md:py-12">
+        <p className="text-teal-500">GET IN TOUCH</p>
+        <h1 className="font-serif text-4xl font-bold sm:text-5xl md:text-7xl">Contact Us</h1>
        <hr/>
-       <div className ="m-15">
-         <h1 className="font-bold text-2xl" >We'd love to hear from you.</h1>
-         <p> Whether you have a question about your order, need help finding
+       <div className="my-8 md:my-15">
+         <h1 className="text-xl font-bold sm:text-2xl">We'd love to hear from you.</h1>
+         <p className="mt-2 max-w-3xl leading-relaxed"> Whether you have a question about your order, need help finding
          the right size, or just want to say hello — our team is here for you.
           Reach us through any of the channels below.</p>
        </div>
-       <div className ="m-10 flex gap-5">
+       <div className="my-6 flex items-start gap-4 sm:my-10 sm:gap-5">
          <Image
-            src={assetPath("/icons8-incoming-call-32.png")}
-            alt="Describe the picture"
+            src="https://fpvhibczsrfsiliwpxhh.supabase.co/storage/v1/object/public/Pictures/icons8-location-32.png"
+            alt="Phone"
             width={50}
             height={100}
-            className="h-[50px] rounded-lg border-black border-2 p-2"
+            className="h-[50px] w-[50px] shrink-0 rounded-lg border-2 border-black p-2"
           />
          <span>
            <h1>PHONE</h1>
-           <p>08030929606</p>
+           <p className="break-words">08030929606</p>
          </span>
        </div>
-       <div className ="m-10 flex gap-5">
+       <div className="my-6 flex items-start gap-4 sm:my-10 sm:gap-5">
          <Image
-            src={assetPath("/icons8-gmail-32.png")}
-            alt="Describe the picture"
+            src="https://fpvhibczsrfsiliwpxhh.supabase.co/storage/v1/object/public/Pictures/icons8-gmail-32.png"
+            alt="Email"
             width={50}
             height={100}
-            className="h-[50px] rounded-lg border-black border-2 p-2"
+            className="h-[50px] w-[50px] shrink-0 rounded-lg border-2 border-black p-2"
           />
-         <span>
-           <h1>E-MAIL</h1>
-           <p> titoiunobi @gmail</p>
+         <span className="min-w-0">
+           <h1 className="font-bold">E-MAIL</h1>
+           <p className="break-all">titoizunobi@gmail.com</p>
          </span>
        </div>
-       <div className ="m-10 flex gap-5 mb-25">
+       <div className="mb-12 mt-6 flex items-start gap-4 sm:mb-16 sm:mt-10 sm:gap-5 md:mb-25">
          <Image
-           src="/icons8-location-32.png"
-           alt="Describe the picture"
+           src="https://fpvhibczsrfsiliwpxhh.supabase.co/storage/v1/object/public/Pictures/icons8-location-32.png"
+           alt="Location"
            width={50}
            height={100}
-           className="h-[50px] rounded-lg border-black border-2 p-2"
+           className="h-[50px] w-[50px] shrink-0 rounded-lg border-2 border-black p-2"
           />
-         <span>
-           <h1>ADDRESS</h1>
+         <span className="min-w-0">
+           <h1 className="font-bold">ADDRESS</h1>
            <p>14 Adeola Odeku Street, Victoria Island, Lagos, Nigeria</p>
          </span>
        </div>
        <hr/>
-       <h1 className = "font-bold mt-10">FOLLOW US</h1>
-       <div className="flex gap-10 my-5">
-        <button className="rounded border-2 border-black px-4 py-2 transition hover:border-teal-600 hover:text-teal-600 block"> <p className="font-bold">INSTAGRAM</p> <p>@ millennium.ng</p></button>
-        <button className="rounded border-2 border-black px-4 py-2 transition hover:border-teal-600 hover:text-teal-600 block"> <p className="font-bold">FACEBOOOK</p> <p>Millennium Nigeria</p> </button>
-        <button className="rounded border-2 border-black px-4 py-2 transition hover:border-teal-600 hover:text-teal-600 block">  <p className="font-bold">LINKEDIN</p> <p>Millennium Fashion</p> </button>
+       <h1 className="mt-8 font-bold md:mt-10">FOLLOW US</h1>
+       <div className="my-5 grid grid-cols-1 gap-3 sm:grid-cols-2 md:grid-cols-3 md:gap-5 lg:gap-10">
+        <button className="block rounded border-2 border-black px-4 py-3 text-left transition hover:border-teal-600 hover:text-teal-600"> <p className="font-bold">INSTAGRAM</p> <p className="break-all">@ millennium.ng</p></button>
+        <button className="block rounded border-2 border-black px-4 py-3 text-left transition hover:border-teal-600 hover:text-teal-600"> <p className="font-bold">FACEBOOK</p> <p>Millennium Nigeria</p> </button>
+        <button className="block rounded border-2 border-black px-4 py-3 text-left transition hover:border-teal-600 hover:text-teal-600 sm:col-span-2 md:col-span-1">  <p className="font-bold">LINKEDIN</p> <p>Millennium Fashion</p> </button>
        </div>
       <div>
         <form>
@@ -72,7 +72,7 @@ export default function Page() {
                 type="text"
                 name="name"
                 placeholder="Your name"
-                className="rounded border border-gray-400 px-4 py-3"
+                className="w-full rounded border border-gray-400 px-4 py-3"
               />
             </label>
             <label className="flex flex-col gap-2">
@@ -81,7 +81,7 @@ export default function Page() {
                 type="email"
                 name="email"
                 placeholder="Your email"
-                className="rounded border border-gray-400 px-4 py-3"
+                className="w-full rounded border border-gray-400 px-4 py-3"
               />
             </label>
           </div>
@@ -103,7 +103,7 @@ export default function Page() {
               className="w-full resize-y rounded border border-gray-400 px-4 py-3"
             />
           </label>
-        <button className="rounded bg-teal-400 px-4 py-5 font-bold text-2xl w-full mt-10 "> SEND MESSAGE</button>
+        <button className="mt-8 w-full rounded bg-teal-400 px-4 py-4 text-xl font-bold transition hover:bg-teal-500 sm:mt-10 sm:py-5 sm:text-2xl"> SEND MESSAGE</button>
         </form>
       </div>
       </div>
