@@ -17,3 +17,10 @@ const nextConfig: NextConfig = {
   },
 };
 export default nextConfig;
+const nextConfig = {
+  output: 'export',
+  basePath: '/repo-name',
+  trailingSlash: true,
+  images: { unoptimized: true },
+}
+module.exports = nextConfig

@@ -40,7 +40,7 @@ export default function Page() {
 
         <div className="relative h-[520px] w-full overflow-hidden rounded-b-lg sm:h-[700px] lg:h-[900px]">
           <Image
-            src="https://fpvhibczsrfsiliwpxhh.supabase.co/storage/v1/object/public/Pictures/14th-pic.jpg"
+            src="https://fpvhibczsrfsiliwpxhh.supabase.co/storage/v1/object/public/Pictures/7th-pic.jpg"
             alt="Accessories"
             width={1600}
             height={900}

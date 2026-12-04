@@ -49,33 +49,33 @@ function Navbar() {
       {/* Mobile Navigation */}
       {menuOpen && (
         <div className="border-t border-blue-400 px-6 pb-4 md:hidden">
-          <a
+          <Link
             href="/"
             className="block py-3 hover:text-blue-200"
           >
             Home
-          </a>
+          </Link>
 
-          <a
+          <Link
             href="/about"
             className="block py-3 hover:text-blue-200"
           >
             About
-          </a>
+          </Link>
 
-          <a
+          <Link
             href="/products"
             className="block py-3 hover:text-blue-200"
           >
             Products
-          </a>
+          </Link>
 
-          <a
+          <Link
             href="/contact"
             className="block py-3 hover:text-blue-200"
           >
             Contact
-          </a>
+          </Link>
         </div>
       )}
     </nav>
